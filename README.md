@@ -32,6 +32,12 @@
 - **「必然性」的五层含义**：L1 严格定理｜L2 条件性结论｜L3 理论解释（含建模类比）｜L4 经验规律｜L5 启发式类比或开放猜想。00/01 卷为早期叙事体例，部分段落以「必然性」提示收束，条件限定写在该段文字内；正文凡与边界注记冲突之处，以边界注记为准。
 - **前沿引文**：书中前沿小节标注了 arXiv 编号与作者，可自行检索原文核对。
 
+## 📌 阅读定位与成熟度
+
+- **定位**：本丛书是跨卷的综合、导读与索引——把分散在标准教材与原始论文中的结论放到统一视角下重新组织，并逐条标注条件与边界。它不替代标准教材与原始论文（如统计推断的 Casella & Berger、机器学习的 ESL / PRML / Murphy、强化学习的 Sutton & Barto），关键推导、数值与前沿论断请回原始文献核对。
+- **成熟度不一**：总序为 V2.2；00、01 卷为早期叙事体例，条件写在段内（见总序「阅读说明」）；04、07 卷仍标注为 V0.1 初稿，前沿小节随新论文持续增补。各卷完成度不同，引用时请以各卷标注的版本与边界注记为准。
+- **前沿小节**：各卷「前沿进展」小节追踪 arXiv、会议论文与研究者博客，标注 arXiv 编号等来源以便回溯；它们属于文献追踪与评论性质（多为 L3–L5），不保证每条推导都已独立验算，关键结论请回原始论文核对。
+
 ## 💻 示例代码
 
 - 各卷目录下的 `*.py` 为与正文配套的独立 Python 示例脚本，`fig_*.png` 为书中插图（多由对应脚本生成）。
@@ -58,6 +64,6 @@
 
 ## English
 
-This repository hosts the public reading edition of the nine-volume Chinese series ***The Truth of Intelligence: The Mathematical Inevitability Behind AI*** (00–08): from topology, measure theory, optimization and statistical mechanics to statistics, causal inference, operations research, machine learning, deep learning, reinforcement learning, large language models and general AI agents. It contains the Markdown text, figures and self-contained Python examples.
+This repository hosts the public reading edition of the nine-volume Chinese series ***The Truth of Intelligence: The Mathematical Inevitability Behind AI*** (00–08): from topology, measure theory, optimization and statistical mechanics to statistics, causal inference, operations research, machine learning, deep learning, reinforcement learning, large language models and general AI agents. It contains the Markdown text, figures and self-contained Python examples. The series is a cross-volume synthesis and reading guide, not a substitute for standard textbooks or primary papers: key derivations and frontier claims should be checked against the original sources. The volumes differ in maturity (the preface is V2.2; volumes 00–01 follow an earlier narrative style; volumes 04 and 07 are still marked V0.1 drafts), and frontier sections track recent arXiv papers and blog posts — read them together with the boundary notes.
 
 License: see [LICENSE](./LICENSE).
