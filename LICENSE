@@ -1,0 +1,66 @@
+版权声明与私人使用授权协议
+Copyright Notice and Personal Private-Use License
+
+版权所有 © 2026 作者（夏正勋）。保留所有权利。
+Copyright © 2026 The Author (Xia Zhengxun). All rights reserved.
+
+【重要提示】本协议不是开源许可证（非 OSI 认可）。本仓库公开可见，但仅授权个人私下、非商业使用；任何超范围使用均需作者事先书面许可。
+[IMPORTANT] This is NOT an open-source license (not OSI-approved). This repository is publicly visible, but use is licensed only for personal, private, non-commercial purposes. Any use beyond that scope requires the prior written permission of the Author.
+
+本协议适用于本仓库中由作者创作的全部内容，包括但不限于书籍正文（Markdown）、插图、示例代码及随附文档（以下合称"本作品"）。
+This License applies to all content authored by the Author in this repository, including but not limited to the book text (Markdown), illustrations, sample code and accompanying documentation (collectively, the "Work").
+
+1. 公开可见 / Public Visibility
+本作品在 GitHub 等平台公开可见，仅为展示与阅读便利之目的。公开可见不构成任何开源许可或公共领域声明，也不授予本协议明确列举之外的任何权利。
+The Work is publicly visible on platforms such as GitHub for display and reading convenience only. Public visibility does not grant any open-source license or place the Work in the public domain, and grants no rights other than those expressly set out in this License.
+
+2. 许可范围 / Limited Grant
+在遵守本协议全部条款的前提下，作者授予您一项有限的、非独占的、不可转让的、不可再许可的、可撤销的许可：仅为个人学习、研究等私人目的，在您的私人设备上访问、下载、阅读本作品，并可为私人学习之目的在本地运行示例代码。
+Subject to full compliance with this License, the Author grants you a limited, non-exclusive, non-transferable, non-sublicensable, revocable license solely to access, download and read the Work on your personal devices, and to run the sample code locally, for your personal, private, non-commercial study and research purposes only.
+
+3. 使用限制 / Restrictions
+未经作者事先书面许可，您不得（也不得允许他人）：
+Without the prior written permission of the Author, you may not (nor permit others to):
+(a) 将本作品的全部或任何部分用于任何商业目的，包括销售、出租、许可、付费服务、商业培训、商业咨询或商业产品集成；
+use all or any part of the Work for any commercial purpose, including sale, rental, licensing, paid services, commercial training, commercial consulting or integration into commercial products;
+(b) 复制、发布、上传、传播、分发、转让、公开表演或公开展示本作品的全部或任何部分，包括将其重新发布至任何网站、网盘、代码托管平台、公开仓库，或通过任何渠道提供给任何第三方；
+copy, publish, upload, transmit, distribute, transfer, publicly perform or publicly display all or any part of the Work, including reposting it to any website, cloud drive, code hosting platform or public repository, or providing it to any third party through any channel;
+(c) 修改、改编、翻译、汇编、演绎或以其他方式基于本作品创作衍生作品，或将其与其他材料组合后对外发布；
+modify, adapt, translate, compile, create derivative works based on the Work, or combine it with other materials for external distribution;
+(d) 将本作品的全部或任何部分用于训练、微调、评测或开发任何人工智能/机器学习模型，或用于构建任何数据集、语料库后对外提供；
+use all or any part of the Work to train, fine-tune, evaluate or develop any artificial intelligence or machine learning model, or to build any dataset or corpus for external provision;
+(e) 删除、遮蔽或篡改本作品中的版权声明、作者署名、本协议或其他权利声明；
+remove, obscure or alter any copyright notice, author attribution, this License or other proprietary notices in the Work; or
+(f) 将本作品的全部或任何部分用于任何违法、侵权或损害他人合法权益的用途。
+use all or any part of the Work for any unlawful or infringing purpose, or any purpose that harms the lawful rights and interests of others.
+
+4. 第三方内容 / Third-Party Content
+本作品引用的论文、著作、图片、数据、商标及其他第三方内容，其权利归各自权利人所有，不在本协议授权范围内。相关引用仅用于学术讨论、评论与说明；如权利人认为引用不当，请联系作者处理。
+Third-party papers, books, images, data, trademarks and other content cited or referenced in the Work remain the property of their respective rights holders and are not licensed under this License. Such references are for academic discussion, commentary and explanation only; any rights holder who considers a reference inappropriate may contact the Author for removal.
+
+5. 知识产权归属 / Ownership
+本作品及其全部知识产权（包括著作权、商标权及其他权利）始终归作者所有。本协议未明示授予的权利均由作者保留。本协议不构成任何明示或默示的权利转让、许可或放弃。
+All intellectual property rights in and to the Work (including copyright, trademark and other rights) remain vested in the Author. All rights not expressly granted by this License are reserved. This License does not constitute any express or implied assignment, license or waiver.
+
+6. 无担保与责任限制 / No Warranty; Limitation of Liability
+本作品按"现状"提供，不附带任何明示或默示的担保，包括但不限于准确性、完整性、适销性、特定用途适用性及不侵权的担保。在任何情况下，作者均不对因使用或无法使用本作品而产生的任何直接、间接、附带、特殊或后果性损害承担责任。
+The Work is provided "AS IS", without warranty of any kind, express or implied, including but not limited to warranties of accuracy, completeness, merchantability, fitness for a particular purpose and non-infringement. In no event shall the Author be liable for any direct, indirect, incidental, special or consequential damages arising out of the use of or inability to use the Work.
+
+7. 终止 / Termination
+您违反本协议任何条款的，本协议项下的许可自动终止，您应立即停止使用本作品并删除您持有或控制的所有副本。本协议第 3、5、6、8 条在许可终止后继续有效。
+Your rights under this License terminate automatically upon any breach by you of any term hereof. Upon termination, you shall immediately cease using the Work and delete all copies in your possession or control. Sections 3, 5, 6 and 8 shall survive termination.
+
+8. 其他 / Miscellaneous
+8.1 本协议受中华人民共和国法律管辖；因本协议引起的争议，双方应友好协商解决，协商不成的，提交作者住所地有管辖权的人民法院诉讼解决。
+This License shall be governed by the laws of the People's Republic of China. Any dispute arising out of this License shall first be resolved through friendly negotiation; failing that, it shall be submitted to the competent court at the Author's domicile.
+8.2 本协议以中英文写成，两种文本具有同等效力；如两种文本存在歧义，以中文文本为准。
+This License is written in Chinese and English, both texts being equally authentic; in case of any discrepancy, the Chinese text shall prevail.
+8.3 本协议任何条款被认定为无效或不可执行的，不影响其余条款的效力。
+If any provision of this License is held invalid or unenforceable, the remaining provisions shall remain in full force and effect.
+8.4 作者可通过书面方式（含电子邮件）另行授予许可，或对特定用途作出豁免。
+The copyright holder may grant separate permissions or waive specific requirements in writing (including by email).
+
+授权联系 / Licensing Contact: 969699@qq.com
+
+免责声明：本协议为作者自行拟定的授权文本，不构成法律意见；正式发布前建议由执业律师审阅。
+Disclaimer: This License is a self-drafted text by the Author and does not constitute legal advice; review by a qualified lawyer is recommended before formal release.
