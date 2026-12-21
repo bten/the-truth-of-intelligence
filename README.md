@@ -40,9 +40,9 @@
 
 ## 💻 示例代码
 
-- 各卷目录下的 `*.py` 为与正文配套的独立 Python 示例脚本，`fig_*.png` 为书中插图（多由对应脚本生成）。
+- 各卷 `code/` 目录下的 `*.py` 为与正文配套的独立 Python 示例脚本，`figures/` 目录下的 `fig_*.png` 为书中插图（多由对应脚本生成）。
 - 脚本**自包含、自造数据**，不依赖外部数据文件；按脚本需要安装 `numpy`、`matplotlib`、`scipy`、`scikit-learn`、`torch` 等第三方库。
-- 建议在虚拟环境中、进入脚本所在目录运行：`python chXX_xxx.py`（脚本会在当前目录输出图片）。少数脚本运行时间较长。
+- 建议在虚拟环境中进入 `code/` 目录运行：`python chXX_xxx.py`（脚本会在当前目录输出图片，不会改动 `figures/` 中的随书插图）。少数脚本运行时间较长。
 
 ## 📁 仓库结构
 
@@ -52,8 +52,8 @@
 ├── 00 人类理智如何突破直觉的局限/
 │   ├── README.md                 # 分册索引
 │   ├── 01_....md …               # 正文（Markdown）
-│   ├── fig_*.png                 # 插图
-│   └── ch*.py                    # 示例代码
+│   ├── figures/                  # 插图（fig_*.png）
+│   └── code/                     # 示例代码（ch*.py）
 ├── 01 统计学背后的数学必然性/
 ├── …
 └── 08 智能体背后的数学必然性/
@@ -64,6 +64,6 @@
 
 ## English
 
-This repository hosts the public reading edition of the nine-volume Chinese series ***The Truth of Intelligence: The Mathematical Inevitability Behind AI*** (00–08): from topology, measure theory, optimization and statistical mechanics to statistics, causal inference, operations research, machine learning, deep learning, reinforcement learning, large language models and general AI agents. It contains the Markdown text, figures and self-contained Python examples. The series is a cross-volume synthesis and reading guide, not a substitute for standard textbooks or primary papers: key derivations and frontier claims should be checked against the original sources. The volumes differ in maturity (the preface is V2.2; volumes 00–01 follow an earlier narrative style; volumes 04 and 07 are still marked V0.1 drafts), and frontier sections track recent arXiv papers and blog posts — read them together with the boundary notes.
+This repository hosts the public reading edition of the nine-volume Chinese series ***The Truth of Intelligence: The Mathematical Inevitability Behind AI*** (00–08): from topology, measure theory, optimization and statistical mechanics to statistics, causal inference, operations research, machine learning, deep learning, reinforcement learning, large language models and general AI agents. It contains the Markdown text, figures and self-contained Python examples. Each volume stores its figures in `figures/` and its example scripts in `code/`. The series is a cross-volume synthesis and reading guide, not a substitute for standard textbooks or primary papers: key derivations and frontier claims should be checked against the original sources. The volumes differ in maturity (the preface is V2.2; volumes 00–01 follow an earlier narrative style; volumes 04 and 07 are still marked V0.1 drafts), and frontier sections track recent arXiv papers and blog posts — read them together with the boundary notes.
 
 License: see [LICENSE](./LICENSE).
