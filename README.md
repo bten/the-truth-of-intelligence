@@ -4,7 +4,7 @@
 
 > 一套九卷本中文数理丛书：从拓扑、测度、最优化与统计力学出发，逐层拆解统计学、因果推理、运筹学、机器学习、深度学习、强化学习、大语言模型与通用智能体背后的数学结构。
 
-本仓库为**公开阅读版**，收录全书 Markdown 正文、插图与自包含 Python 示例代码；PDF、LaTeX 源码、学习题集与自动排版工作流不在此仓库中。
+本仓库为**公开阅读版**，收录全书 Markdown 正文、插图与自包含 Python 示例代码。
 
 
 ---
@@ -58,6 +58,6 @@
 
 ## English
 
-This repository hosts the public reading edition of the nine-volume Chinese series ***The Truth of Intelligence: The Mathematical Inevitability Behind AI*** (00–08): from topology, measure theory, optimization and statistical mechanics to statistics, causal inference, operations research, machine learning, deep learning, reinforcement learning, large language models and general AI agents. It contains the Markdown text, figures and self-contained Python examples only (no PDFs, LaTeX sources, exercise sets or build workflows).
+This repository hosts the public reading edition of the nine-volume Chinese series ***The Truth of Intelligence: The Mathematical Inevitability Behind AI*** (00–08): from topology, measure theory, optimization and statistical mechanics to statistics, causal inference, operations research, machine learning, deep learning, reinforcement learning, large language models and general AI agents. It contains the Markdown text, figures and self-contained Python examples.
 
 License: see [LICENSE](./LICENSE).
