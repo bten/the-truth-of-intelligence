@@ -11,9 +11,9 @@
 | `00_序章.md` | 三个学习承诺：先问"为什么需要它"、每个直觉用代码验证、区分共识与争议 |
 | `01_第一部分_语言是什么.md` | 第1-2章：语言概率分解、概率链式法则、困惑度、信息量公理化、交叉熵与MLE等价、KL散度；LM Loss 的恰当评分规则、Brier/Tsallis/Rényi 推广与 Fenchel–Young 对偶（2.7） |
 | `02_第二部分_词是什么.md` | 第3-4章：词嵌入、余弦相似度（建模选择）、Word2Vec梯度推导、高维空间几何、JL引理、维度诅咒 |
-| `03_第三部分_注意力是什么.md` | 第5-7章：Attention机制、双线性评分的矩阵表示、缩放因子1/√d的方差分析、Softmax最大熵推导、多头注意力参数等效性；线性注意力前沿：连续化 Softmax、平均之路（TTT/DeltaNet/MesaNet）、GDN2 谱范数稳定性与 D 裁剪/j 修补、LogSumExp/Softmax 泰勒展开级数（5.10）、Softmax Attention 线性化为 Gated DeltaNet（5.11）、Attention Residuals 用层间注意力替代残差（5.12，Full/Block 版与矩阵统一视角）；Attention 稀疏度视角（5.13，标准/线性/Decay 的稀疏下限）；Performer 即 Soft 版 Transformer-VQ（5.14，GMM 统一推导）；DeltaNet 的 L2 Normalize 缘由（5.15，转移矩阵谱条件与 EFLA 连续精确解）；DeltaNet 逆矩阵元素有界性（5.16，归纳/伴随矩阵与双重计算两种证明）；低精度 Attention 的有偏舍入误差（5.17，BF16"两大一小"与 RNE 突变点、$`\beta\gt 1`$ 干掉余项）；线性注意力的 Short Conv（5.18，TTT 的 K=V 退化与"预测自己→NTP"的可辨识性修复）；QK-Clip（5.19，MaxLogit 反馈裁剪、Per-Head 与 Muon 满秩碰撞）；MLA 理论（5.20，训练 MHA 等价解码 MQA、KV Cache 最优与双重 LoRA）；线性注意力简史（5.21，TTT 损失函数演化、DeltaNet 与 $`O(n^2)`$ 求逆）；MLA 缓存预算（7.7）、Attention 即平方复杂度 RNN（7.8）、Softmax 替代品（7.9）、Top-K 光滑近似（7.10） |
+| `03_第三部分_注意力是什么.md` | 第5–7章：Attention 机制与双线性评分的矩阵表示、缩放因子方差分析、Softmax 最大熵推导、多头注意力；线性注意力前沿（TTT/DeltaNet/MesaNet、GDN2 稳定性、DeltaNet 逆矩阵与 L2 归一化、MLA 理论、QK-Clip 等 5.10–5.21）；稀疏度视角与低精度舍入误差（5.13–5.17）。 |
 | `04_第四部分_位置是什么.md` | 第8章：自注意力排列不变性证明、正弦位置编码、RoPE复数旋转推导；KeyNorm（8.7，Key 的 L2 归一化与长度外推、模长/夹角通道分离）；位置编码必要性/NoPE（8.9）、多模态位置编码三原则（8.10）、RoPE 底数下界（8.11）、RoPE-Tie（8.12） |
-| `05_第五部分_网络是什么.md` | 第9-11章：前馈网络非线性必要性、GELU平滑性、LayerNorm梯度稳定性、残差恒等路径；MoE 前沿：门控归一化之争（9.7，KL/REINFORCE/STE 与 ReNorm 的梯度问题）、MQB 序列级 Loss-Free 均衡（9.8，分桶直方图 EMA）、tid2eid 负载均衡构造（9.9，频率贪心与 n-gram Hash）；MoE 几何与负载均衡四篇（9.10–9.14）；第11章续·序列网络与结构化矩阵：HiPPO（11.5–11.6）、SSM 有理生成函数（11.7）、Monarch（11.8）（体例说明：第11章为合章，11.1–11.4 残差连接与 11.5 起「第11章·续」同属第 11 章，全书章号为 1–21） |
+| `05_第五部分_网络是什么.md` | 第9–11章：前馈网络非线性必要性、GELU、LayerNorm 稳定性、残差恒等路径；MoE 前沿（门控归一化、Loss-Free 均衡、负载均衡构造 9.7–9.14）；结构化序列模型（HiPPO、SSM、Monarch 11.5–11.8）。 |
 | `06_第六部分_训练是什么.md` | 第12-14章：反向传播矩阵链式法则、Adam自适应步长、Warmup数学动机、偏差-方差分解、Dropout集成学习解释 |
 | `07_第七部分_规模是什么.md` | 第15-16章：CLM信号密度优势、Scaling Law幂律性质、Chinchilla最优参数-数据分配；Scaling Law 三重分解（优化/架构/数据）、异幂不等式与最优规模指数（16.5） |
 | `08_第八部分_对齐是什么.md` | 第17章：RLHF、Bradley-Terry成对比较模型、PPO的KL约束必要性、DPO闭合形式推导<br>17.14 可证明推理、17.17 基准统计 |
