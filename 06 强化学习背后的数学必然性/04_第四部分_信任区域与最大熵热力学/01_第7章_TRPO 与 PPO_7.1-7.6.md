@@ -164,5 +164,3 @@ Rafailov 等人推导证明，可以通过构造对数后验解析代换，将�
 \mathcal{L}_{\text{DPO}}(\theta; \pi_{\text{ref}}) = -\mathbb{E}_{(x, y_w, y_l)} \left[ \log \sigma \left( \beta \log \frac{\pi_\theta(y_w|x)}{\pi_{\text{ref}}(y_w|x)} - \beta \log \frac{\pi_\theta(y_l|x)}{\pi_{\text{ref}}(y_l|x)} \right) \right]
 ```
 这代表了现代极大语言模型安全无偏对齐前沿最深刻的数学转化对偶。
-
----
