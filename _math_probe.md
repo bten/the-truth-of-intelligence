@@ -32,10 +32,28 @@ P29: $`\tilde{\boldsymbol{x}}`$
 P30: $`\stackrel{!}{=}`$
 P31: $`\displaystyle \frac{a}{b}`$
 P32: $`\limits_\theta`$
+P33: $`\mathbb{R}`$
+P34: $`\sum_{i=1}^n a_i`$
+P35: $`\iint f\,dx\,dy`$
+P36: $`a \Longrightarrow b`$
+P37: $`\langle x, y \rangle`$
+P38: $`a \mid b`$
+P39: $`\big( x \big)`$
+P40: $`\Big[ x \Big]`$
+P41: $`\sqrt{x}`$
+P42: $`\dot{x} + \ddot{x}`$
+P43: $`\odot \otimes \oplus`$
+P44: $`a\ast b`$
+P45: $`\dots \cdots \ldots`$
+P46: $`\tfrac{a}{b}`$
+P47: $`\dfrac{a}{b}`$
+P48: $`\left\{ x \right\}`$
+P49: $`\begin{matrix} a & b \\ c & d \end{matrix}`$
+P50: $`x^{2}_{i}`$
 
-## 块级
+P51 块级 pmatrix：
 
 ```math
-\boldsymbol{x} + \|y\| + J_{\rm DSM}
+\begin{pmatrix}\dot\theta\\ \dot\phi\end{pmatrix}=\begin{pmatrix}0&1/2\\-1/2&0\end{pmatrix}\begin{pmatrix}\theta\\ \phi\end{pmatrix}
 ```
 
