@@ -132,6 +132,7 @@ assert errs['Procrustes\n(30%词拟合)'][1] < 0.5 * errs['不旋转'][1], '留�
 assert align_error(J_A, J_B, R_hat) < align_error(J_A, J_B, R_true) + 0.1
 
 print(f'[OK] R 正交性误差 {orth_err:.2e}（RᵀR=I）')
-print(f'[OK] 拟合词对齐误差 {errs["Procrustes\n(30%词拟合)"][0]:.3f} vs 不旋转 {errs["不旋转"][0]:.3f}')
-print(f'[OK] 留出词对齐误差 {errs["Procrustes\n(30%词拟合)"][1]:.3f} vs 不旋转 {errs["不旋转"][1]:.3f}（单一旋转跨词泛化）')
+_K = 'Procrustes\n(30%词拟合)'
+print(f'[OK] 拟合词对齐误差 {errs[_K][0]:.3f} vs 不旋转 {errs["不旋转"][0]:.3f}')
+print(f'[OK] 留出词对齐误差 {errs[_K][1]:.3f} vs 不旋转 {errs["不旋转"][1]:.3f}（单一旋转跨词泛化）')
 print(f'[OK] 配图已保存：{out}')
